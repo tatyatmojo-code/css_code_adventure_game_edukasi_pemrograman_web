@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="preload" as="image" href="https://i.ibb.co.com/G3Vk9hmr/game-hal-depan.jpg" referrerpolicy="no-referrer">
-  <title>CSS CODE ADVENTURE — Petualangan Pemrograman Web SMK RPL</title>
+  <title>CSS CODE ADVENTURE â€” Petualangan Pemrograman Web SMK RPL</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -240,7 +239,7 @@
     }
   
     /* =====================================================================
-       BACKGROUND MUSIC PLAYER (BGM) — kontrol musik & volume
+       BACKGROUND MUSIC PLAYER (BGM) â€” kontrol musik & volume
        ===================================================================== */
     #bgm-widget {
       position: fixed;
@@ -657,7 +656,7 @@
 <body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
 
   <!-- =====================================================================
-       COVER / HALAMAN DEPAN — tampil pertama kali sebelum menu utama game
+       COVER / HALAMAN DEPAN â€” tampil pertama kali sebelum menu utama game
        ===================================================================== -->
   <div id="cover-screen" role="dialog" aria-modal="true" aria-label="Halaman depan CSS Code Adventure">
     <img class="cover-bg" src="https://i.ibb.co.com/G3Vk9hmr/game-hal-depan.jpg" alt="" aria-hidden="true" referrerpolicy="no-referrer" />
@@ -668,16 +667,16 @@
       <div class="cover-fallback">
         <div class="cf-tag">&lt;welcome to="CSS_CODE_WORLD" /&gt;</div>
         <div class="cf-title">CSS CODE<br/>ADVENTURE</div>
-        <div class="cf-sub">Petualangan Pemrograman Web • SMK RPL</div>
+        <div class="cf-sub">Petualangan Pemrograman Web â€¢ SMK RPL</div>
       </div>
     </div>
 
     <div class="cover-actions">
       <button id="cover-start" type="button" autofocus>
-        <span class="cs-icon" aria-hidden="true">▶</span>
+        <span class="cs-icon" aria-hidden="true">â–¶</span>
         <span>MULAI</span>
       </button>
-      <p class="cover-hint">Klik tombol <strong>MULAI</strong><span class="kbd-hint"> atau tekan <kbd>Enter</kbd> / <kbd>Spasi</kbd></span> untuk memasuki petualangan 🎧</p>
+      <p class="cover-hint">Klik tombol <strong>MULAI</strong><span class="kbd-hint"> atau tekan <kbd>Enter</kbd> / <kbd>Spasi</kbd></span> untuk memasuki petualangan ðŸŽ§</p>
     </div>
   </div>
 
@@ -695,7 +694,7 @@
           </div>
           <div>
             <span class="font-orbitron font-extrabold text-sm sm:text-base tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-400 block">CSS CODE ADVENTURE</span>
-            <span class="text-[11px] text-slate-400 hidden sm:block">SMK RPL • Pemrograman Web Native</span>
+            <span class="text-[11px] text-slate-400 hidden sm:block">SMK RPL â€¢ Pemrograman Web Native</span>
           </div>
         </button>
       </div>
@@ -703,34 +702,34 @@
       <!-- Navigation Quick Pills -->
       <nav class="flex items-center gap-1.5 sm:gap-2 bg-slate-900/80 p-1.5 rounded-xl border border-slate-700/70">
         <button onclick="navigateTo('dashboard')" id="nav-btn-dashboard" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-300 hover:text-white hover:bg-slate-800">
-          <span>🗺️</span> <span class="hidden md:inline">Peta Dunia</span>
+          <span>ðŸ—ºï¸</span> <span class="hidden md:inline">Peta Dunia</span>
         </button>
         <button onclick="navigateTo('evaluation')" id="nav-btn-evaluation" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-300 hover:text-white hover:bg-slate-800">
-          <span>📊</span> <span class="hidden md:inline">Rapor & Evaluasi</span>
+          <span>ðŸ“Š</span> <span class="hidden md:inline">Rapor & Evaluasi</span>
         </button>
         <button onclick="openModal('guide-modal')" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-slate-300 hover:text-white hover:bg-slate-800">
-          <span>📘</span> <span class="hidden md:inline">Petunjuk</span>
+          <span>ðŸ“˜</span> <span class="hidden md:inline">Petunjuk</span>
         </button>
       </nav>
 
       <!-- Player Status HUD -->
       <div class="flex items-center gap-2.5 sm:gap-4">
         <div class="flex items-center gap-2 bg-slate-900/90 border border-cyan-500/30 px-3 py-1.5 rounded-xl">
-          <span class="text-amber-400 text-sm">⚡</span>
+          <span class="text-amber-400 text-sm">âš¡</span>
           <div>
             <div class="text-[10px] uppercase tracking-wider text-slate-400 leading-none">Skor</div>
             <div id="hud-score" class="font-orbitron font-bold text-cyan-300 text-xs sm:text-sm">0</div>
           </div>
         </div>
         <div class="flex items-center gap-2 bg-slate-900/90 border border-purple-500/30 px-3 py-1.5 rounded-xl">
-          <span class="text-yellow-400 text-sm">⭐</span>
+          <span class="text-yellow-400 text-sm">â­</span>
           <div>
             <div class="text-[10px] uppercase tracking-wider text-slate-400 leading-none">Bintang</div>
             <div id="hud-stars" class="font-orbitron font-bold text-purple-300 text-xs sm:text-sm">0 / 18</div>
           </div>
         </div>
         <div class="flex items-center gap-2 bg-slate-900/90 border border-slate-700 px-2.5 py-1.5 rounded-xl">
-          <span id="hud-avatar" class="text-xl">🧑‍💻</span>
+          <span id="hud-avatar" class="text-xl">ðŸ§‘â€ðŸ’»</span>
           <div class="hidden sm:block">
             <div id="hud-player-name" class="text-xs font-bold text-white max-w-[110px] truncate">Siswa RPL</div>
             <div id="hud-progress-text" class="text-[10px] text-cyan-400">0% Selesai</div>
@@ -754,11 +753,12 @@
 
         <!-- Top Badge -->
         <div class="flex flex-wrap items-center justify-between gap-4 z-10">
+		<a href="https://ibb.co.com/h1KHcq0T"><img src="https://i.ibb.co.com/G3Vk9hmr/game-hal-depan.jpg" alt="game hal depan" border="0"></a>
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-300 text-xs font-semibold tracking-wide">
             <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
-            MEDIA PEMBELAJARAN INTERAKTIF • SMK JURUSAN RPL
+            MEDIA PEMBELAJARAN INTERAKTIF â€¢ SMK JURUSAN RPL
           </div>
-          <div class="text-xs text-slate-400 font-code">v2.0 • HTML5 + CSS3 + JS Native</div>
+          <div class="text-xs text-slate-400 font-code">v2.0 â€¢ HTML5 + CSS3 + JS Native</div>
         </div>
 
         <!-- Center Hero Split (16:9 Optimized) -->
@@ -799,15 +799,15 @@
             <!-- Primary Action Buttons -->
             <div class="flex flex-wrap items-center gap-4 pt-2">
               <button onclick="handleStartClick()" class="btn-cyber px-8 py-4 rounded-2xl font-orbitron font-bold text-white text-sm sm:text-base tracking-wider flex items-center gap-3">
-                <span>🚀</span>
+                <span>ðŸš€</span>
                 <span id="landing-start-label">MULAI GAME</span>
               </button>
               <button onclick="openModal('guide-modal')" class="px-6 py-4 rounded-2xl bg-slate-800/90 hover:bg-slate-700/90 border border-cyan-500/40 text-cyan-200 font-semibold text-sm sm:text-base transition flex items-center gap-2.5">
-                <span>📖</span>
+                <span>ðŸ“–</span>
                 <span>PETUNJUK</span>
               </button>
               <button onclick="openModal('about-modal')" class="px-6 py-4 rounded-2xl bg-slate-800/90 hover:bg-slate-700/90 border border-purple-500/40 text-purple-200 font-semibold text-sm sm:text-base transition flex items-center gap-2.5">
-                <span>ℹ️</span>
+                <span>â„¹ï¸</span>
                 <span>TENTANG GAME</span>
               </button>
             </div>
@@ -885,7 +885,7 @@
 
         <!-- Bottom Curriculum Footer -->
         <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-slate-800/80 text-xs text-slate-400 z-10">
-          <span>Capaian Pembelajaran: Sintaks CSS • Text Styling • Box Model • Flexbox • Debugging • Proyek Web</span>
+          <span>Capaian Pembelajaran: Sintaks CSS â€¢ Text Styling â€¢ Box Model â€¢ Flexbox â€¢ Debugging â€¢ Proyek Web</span>
           <span class="text-cyan-400">Standar Ketuntasan Minimal (KKM): 80</span>
         </div>
       </div>
@@ -923,7 +923,7 @@
           </div>
 
           <div class="bg-blue-950/40 border border-blue-500/30 rounded-2xl p-4 text-xs sm:text-sm text-blue-200 flex items-start gap-3">
-            <span class="text-xl">💡</span>
+            <span class="text-xl">ðŸ’¡</span>
             <div>
               <strong>Alur Evaluasi Pembelajaran:</strong> Sebelum memasuki Level 1, kamu akan mengerjakan <strong>Pre-Test (5 soal singkat)</strong> untuk mengukur kemampuan awalmu sebelum bertualang di CSS Code World.
             </div>
@@ -931,10 +931,10 @@
 
           <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
             <button type="button" onclick="navigateTo('landing')" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-sm transition">
-              ← Kembali
+              â† Kembali
             </button>
             <button type="submit" class="btn-cyber px-8 py-3.5 rounded-xl font-orbitron font-bold text-white text-sm tracking-wide">
-              LANJUT KE PRE-TEST →
+              LANJUT KE PRE-TEST â†’
             </button>
           </div>
         </form>
@@ -975,7 +975,7 @@
         <div class="flex items-center justify-between mt-8 pt-6 border-t border-slate-800">
           <span class="text-xs text-slate-400" id="test-competency-tag">Kompetensi: Konsep Dasar CSS</span>
           <button id="test-next-btn" onclick="nextTestQuestion()" disabled class="btn-cyber px-7 py-3 rounded-xl font-orbitron font-bold text-sm text-white">
-            LANJUT →
+            LANJUT â†’
           </button>
         </div>
       </div>
@@ -990,12 +990,12 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-5 flex items-center gap-4">
             <div id="dash-avatar" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-purple-600/30 border border-cyan-400/40 flex items-center justify-center text-4xl sm:text-5xl shadow-lg">
-              🧑‍💻
+              ðŸ§‘â€ðŸ’»
             </div>
             <div>
               <div class="flex items-center gap-2">
                 <span class="px-2.5 py-0.5 rounded-md bg-cyan-500/15 text-cyan-300 text-xs font-bold" id="dash-class">XI RPL</span>
-                <span class="text-xs text-slate-400">• Explorer CSS World</span>
+                <span class="text-xs text-slate-400">â€¢ Explorer CSS World</span>
               </div>
               <h2 id="dash-name" class="font-orbitron font-bold text-xl sm:text-2xl text-white mt-1">Siswa RPL</h2>
               <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Selesaikan ke-6 wilayah untuk membuka Post-Test & Sertifikat Kelulusan.</p>
@@ -1060,7 +1060,7 @@
         <div class="flex flex-wrap items-center justify-between gap-4 pb-6 mb-6 border-b border-slate-800">
           <div>
             <button onclick="navigateTo('dashboard')" class="text-xs font-semibold text-cyan-400 hover:text-cyan-300 mb-2 inline-flex items-center gap-1">
-              ← Kembali ke Peta Dunia
+              â† Kembali ke Peta Dunia
             </button>
             <div class="flex items-center gap-3">
               <span id="mat-level-badge" class="px-3 py-1 rounded-lg bg-cyan-500/20 border border-cyan-400/40 font-orbitron font-bold text-xs text-cyan-300">LEVEL 1</span>
@@ -1068,7 +1068,7 @@
             </div>
           </div>
           <button onclick="startLevelChallenges()" class="btn-cyber px-7 py-3.5 rounded-2xl font-orbitron font-bold text-sm text-white flex items-center gap-2">
-            <span>⚔️</span>
+            <span>âš”ï¸</span>
             <span>MULAI TANTANGAN LEVEL</span>
           </button>
         </div>
@@ -1079,7 +1079,7 @@
           <div class="lg:col-span-7 space-y-6">
             <div class="bg-blue-950/35 border border-blue-500/30 rounded-2xl p-5">
               <h3 class="font-bold text-cyan-300 text-sm uppercase tracking-wider mb-2 flex items-center gap-2">
-                <span>🎯</span> Tujuan Pembelajaran
+                <span>ðŸŽ¯</span> Tujuan Pembelajaran
               </h3>
               <ul id="mat-objectives" class="space-y-1.5 text-sm text-slate-200 list-disc list-inside">
                 <!-- Populated by JS -->
@@ -1088,7 +1088,7 @@
 
             <div class="space-y-4">
               <h3 class="font-orbitron font-bold text-lg text-white flex items-center gap-2">
-                <span>📚</span> Konsep & Penjelasan Materi
+                <span>ðŸ“š</span> Konsep & Penjelasan Materi
               </h3>
               <div id="mat-content" class="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
                 <!-- Populated by JS -->
@@ -1127,7 +1127,7 @@
             </div>
 
             <button onclick="startLevelChallenges()" class="w-full btn-cyan py-4 rounded-2xl font-orbitron font-bold text-white text-sm tracking-wide shadow-lg">
-              SIAP! KERJAKAN MISI LEVEL INI →
+              SIAP! KERJAKAN MISI LEVEL INI â†’
             </button>
           </div>
         </div>
@@ -1143,15 +1143,15 @@
         <div class="flex flex-wrap items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-800">
           <div class="flex items-center gap-3">
             <button onclick="confirmExitLevel()" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300 transition">
-              ← Peta
+              â† Peta
             </button>
             <button onclick="backToMaterial()" class="px-3.5 py-2 rounded-xl bg-indigo-950/80 hover:bg-indigo-900 border border-indigo-500/40 text-xs font-semibold text-indigo-200 transition">
-              📖 Lihat Materi
+              ðŸ“– Lihat Materi
             </button>
             <div>
               <div class="flex items-center gap-2">
                 <span id="chal-level-tag" class="text-xs font-orbitron font-bold text-cyan-400">LEVEL 1</span>
-                <span class="text-slate-600">•</span>
+                <span class="text-slate-600">â€¢</span>
                 <span id="chal-type-tag" class="px-2.5 py-0.5 rounded-md bg-purple-500/20 border border-purple-400/30 text-purple-300 text-xs font-semibold">Multiple Choice</span>
               </div>
               <h2 id="chal-title" class="font-orbitron font-bold text-lg sm:text-xl text-white mt-0.5">Judul Tantangan</h2>
@@ -1161,14 +1161,14 @@
           <!-- Mission Stepper, Lives & Timer -->
           <div class="flex items-center gap-3">
             <div id="chal-timer-box" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-xl bg-rose-950/70 border border-rose-500/40 text-rose-300 font-orbitron text-xs font-bold">
-              <span>⏱️</span>
+              <span>â±ï¸</span>
               <span id="chal-timer-text">01:30</span>
             </div>
             <div class="px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-slate-300">
               Misi <span id="chal-step-num" class="text-cyan-400 font-orbitron font-bold">1</span> / <span id="chal-step-total">4</span>
             </div>
             <div class="px-3.5 py-1.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-semibold text-amber-300">
-              Nyawa: <span id="chal-attempts">❤️❤️❤️</span>
+              Nyawa: <span id="chal-attempts">â¤ï¸â¤ï¸â¤ï¸</span>
             </div>
           </div>
         </div>
@@ -1186,7 +1186,7 @@
         <!-- Educational Feedback Box -->
         <div id="chal-feedback-box" class="hidden mt-6 rounded-2xl p-5 border transition-all">
           <div class="flex items-start gap-3.5">
-            <div id="chal-feedback-icon" class="text-2xl mt-0.5">✅</div>
+            <div id="chal-feedback-icon" class="text-2xl mt-0.5">âœ…</div>
             <div class="flex-1 space-y-1.5">
               <h4 id="chal-feedback-title" class="font-orbitron font-bold text-base">Jawaban Benar!</h4>
               <p id="chal-feedback-msg" class="text-sm leading-relaxed"></p>
@@ -1204,19 +1204,19 @@
     <section id="view-level-result" class="view-section">
       <div class="max-w-3xl mx-auto rounded-3xl glass-panel neon-border p-6 sm:p-10 text-center relative overflow-hidden">
         <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 text-xs font-bold mb-4">
-          <span>🏆</span> MISI WILAYAH SELESAI
+          <span>ðŸ†</span> MISI WILAYAH SELESAI
         </div>
         <h2 id="res-level-title" class="font-orbitron font-black text-2xl sm:text-4xl text-white mb-2">LEVEL 1 DITAKLUKKAN!</h2>
         <p id="res-level-subtitle" class="text-slate-400 text-sm mb-6">Kamu telah menguasai dasar-dasar Cascading Style Sheets.</p>
 
         <!-- Stars Display -->
         <div id="res-stars" class="flex justify-center gap-3 text-4xl sm:text-5xl my-6">
-          ⭐⭐⭐
+          â­â­â­
         </div>
 
         <!-- Unlocked Badge Card -->
         <div class="max-w-md mx-auto bg-gradient-to-r from-indigo-950/90 to-purple-950/90 border border-purple-400/40 rounded-2xl p-4 mb-6 flex items-center gap-4 text-left">
-          <div id="res-badge-icon" class="text-4xl">🛡️</div>
+          <div id="res-badge-icon" class="text-4xl">ðŸ›¡ï¸</div>
           <div>
             <div class="text-[11px] uppercase tracking-wider text-purple-300 font-bold">Badge Penghargaan Diperoleh</div>
             <div id="res-badge-name" class="font-orbitron font-bold text-white text-base">CSS Novice</div>
@@ -1251,10 +1251,10 @@
 
         <div class="flex flex-wrap justify-center gap-4">
           <button onclick="retryCurrentLevel()" class="px-6 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-semibold text-sm transition">
-            🔄 Ulangi Level
+            ðŸ”„ Ulangi Level
           </button>
           <button onclick="navigateTo('dashboard')" class="btn-cyber px-8 py-3.5 rounded-2xl font-orbitron font-bold text-sm text-white">
-            LANJUT KE PETA DUNIA →
+            LANJUT KE PETA DUNIA â†’
           </button>
         </div>
       </div>
@@ -1273,10 +1273,10 @@
           </div>
           <div class="flex flex-wrap gap-3">
             <button onclick="navigateTo('dashboard')" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs sm:text-sm font-semibold text-slate-200 transition">
-              ← Peta Dunia
+              â† Peta Dunia
             </button>
             <button onclick="confirmResetProgress()" class="px-4 py-2.5 rounded-xl bg-rose-950/80 hover:bg-rose-900 border border-rose-500/40 text-xs sm:text-sm font-semibold text-rose-200 transition">
-              🗑️ Reset Progres
+              ðŸ—‘ï¸ Reset Progres
             </button>
           </div>
         </div>
@@ -1306,7 +1306,7 @@
           <div class="bg-slate-900/90 border border-emerald-500/30 rounded-2xl p-4">
             <div class="text-xs text-slate-400">5. Peningkatan (Gain)</div>
             <div id="eval-gain" class="font-orbitron font-bold text-2xl text-emerald-400 mt-1">-</div>
-            <div class="text-[11px] text-slate-500 mt-1">Pre-Test → Post-Test</div>
+            <div class="text-[11px] text-slate-500 mt-1">Pre-Test â†’ Post-Test</div>
           </div>
         </div>
 
@@ -1349,10 +1349,10 @@
       <div class="max-w-5xl mx-auto space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <button onclick="navigateTo('dashboard')" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-sm font-semibold text-slate-200 transition">
-            ← Kembali ke Peta Dunia
+            â† Kembali ke Peta Dunia
           </button>
           <button onclick="window.print()" class="btn-cyber px-6 py-2.5 rounded-xl font-orbitron font-bold text-sm text-white flex items-center gap-2">
-            <span>🖨️</span>
+            <span>ðŸ–¨ï¸</span>
             <span>CETAK / SIMPAN SERTIFIKAT (PDF)</span>
           </button>
         </div>
@@ -1425,9 +1425,9 @@
     <div class="max-w-2xl w-full rounded-3xl glass-panel neon-border p-6 sm:p-8 max-h-[88vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-800">
         <h3 class="font-orbitron font-bold text-xl text-cyan-300 flex items-center gap-2">
-          <span>📖</span> Petunjuk Bermain
+          <span>ðŸ“–</span> Petunjuk Bermain
         </h3>
-        <button onclick="closeModal('guide-modal')" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold">✕</button>
+        <button onclick="closeModal('guide-modal')" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold">âœ•</button>
       </div>
       <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
         <div class="bg-slate-900/80 p-4 rounded-2xl border border-slate-800">
@@ -1458,9 +1458,9 @@
     <div class="max-w-2xl w-full rounded-3xl glass-panel neon-border-purple p-6 sm:p-8 max-h-[88vh] overflow-y-auto">
       <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-800">
         <h3 class="font-orbitron font-bold text-xl text-purple-300 flex items-center gap-2">
-          <span>ℹ️</span> Tentang CSS Code Adventure
+          <span>â„¹ï¸</span> Tentang CSS Code Adventure
         </h3>
-        <button onclick="closeModal('about-modal')" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold">✕</button>
+        <button onclick="closeModal('about-modal')" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold">âœ•</button>
       </div>
       <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
         <p>
@@ -1489,7 +1489,7 @@
   <!-- Custom Confirmation Dialog Modal (No native confirm/alert!) -->
   <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="max-w-md w-full rounded-3xl glass-panel neon-border p-6 text-center space-y-4">
-      <div class="text-4xl">⚠️</div>
+      <div class="text-4xl">âš ï¸</div>
       <h3 id="confirm-modal-title" class="font-orbitron font-bold text-lg text-white">Konfirmasi Tindakan</h3>
       <p id="confirm-modal-msg" class="text-sm text-slate-300">Apakah kamu yakin ingin melanjutkan?</p>
       <div class="flex justify-center gap-3 pt-2">
@@ -1501,7 +1501,7 @@
 
   <!-- Toast Notification -->
   <div id="toast-box" class="hidden fixed bottom-5 right-5 z-50 max-w-sm bg-slate-900/95 border border-cyan-400/50 text-cyan-200 px-4 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm font-medium flex items-center gap-2.5">
-    <span id="toast-icon">🔔</span>
+    <span id="toast-icon">ðŸ””</span>
     <span id="toast-text">Notifikasi</span>
   </div>
 
@@ -1515,12 +1515,12 @@
     const STORAGE_KEY = 'css_code_adventure_save_v1';
 
     const AVATARS = [
-      { id: 'coder1', emoji: '🧑‍💻', label: 'Cyber Dev' },
-      { id: 'coder2', emoji: '👩‍💻', label: 'Code Queen' },
-      { id: 'robot', emoji: '🤖', label: 'Bot CSS' },
-      { id: 'ninja', emoji: '🥷', label: 'Style Ninja' },
-      { id: 'astronaut', emoji: '🧑‍🚀', label: 'Web Pioneer' },
-      { id: 'wizard', emoji: '🧙‍♂️', label: 'CSS Wizard' }
+      { id: 'coder1', emoji: 'ðŸ§‘â€ðŸ’»', label: 'Cyber Dev' },
+      { id: 'coder2', emoji: 'ðŸ‘©â€ðŸ’»', label: 'Code Queen' },
+      { id: 'robot', emoji: 'ðŸ¤–', label: 'Bot CSS' },
+      { id: 'ninja', emoji: 'ðŸ¥·', label: 'Style Ninja' },
+      { id: 'astronaut', emoji: 'ðŸ§‘â€ðŸš€', label: 'Web Pioneer' },
+      { id: 'wizard', emoji: 'ðŸ§™â€â™‚ï¸', label: 'CSS Wizard' }
     ];
 
     /**
@@ -1603,7 +1603,7 @@
           'Spacing'
         ],
         correct: 1,
-        explanation: 'Urutan CSS Box Model dari dalam ke luar adalah: Content → Padding (jarak dalam) → Border (garis tepi) → Margin (jarak luar).'
+        explanation: 'Urutan CSS Box Model dari dalam ke luar adalah: Content â†’ Padding (jarak dalam) â†’ Border (garis tepi) â†’ Margin (jarak luar).'
       },
       {
         id: 'q7',
@@ -1642,8 +1642,8 @@
         code: 'LEVEL 1',
         title: 'CSS Fundamentals',
         region: 'Gerbang Sintaks Cyber',
-        icon: '🌐',
-        badge: { icon: '🛡️', name: 'Syntax Guardian', desc: 'Menguasai struktur dasar selector, property, value, dan integrasi CSS.' },
+        icon: 'ðŸŒ',
+        badge: { icon: 'ðŸ›¡ï¸', name: 'Syntax Guardian', desc: 'Menguasai struktur dasar selector, property, value, dan integrasi CSS.' },
         competency: 'Memahami konsep, struktur aturan CSS, selector, dan cara menghubungkan CSS ke HTML.',
         objectives: [
           'Memahami pengertian dan fungsi CSS dalam memisahkan struktur dan tampilan web.',
@@ -1738,8 +1738,8 @@
         code: 'LEVEL 2',
         title: 'Text Styling',
         region: 'Menara Tipografi Neon',
-        icon: '✍️',
-        badge: { icon: '✒️', name: 'Typography Artist', desc: 'Ahli mengatur warna, jenis huruf, ukuran, ketebalan, dan perataan teks.' },
+        icon: 'âœï¸',
+        badge: { icon: 'âœ’ï¸', name: 'Typography Artist', desc: 'Ahli mengatur warna, jenis huruf, ukuran, ketebalan, dan perataan teks.' },
         competency: 'Mengimplementasikan properti tipografi CSS (color, font-family, font-size, font-weight, text-align, text-decoration).',
         objectives: [
           'Mengatur warna teks menggunakan properti color (nama warna, HEX, RGB).',
@@ -1794,7 +1794,7 @@
             type: 'visual_coding',
             typeLabel: 'Visual Coding Challenge',
             title: 'Desain Banner Judul Artikel',
-            instruction: 'Atur elemen <code>.banner-title</code> dengan ketentuan:<br>• <code>text-align: center;</code><br>• <code>font-size: 28px;</code><br>• <code>font-weight: bold;</code><br>• <code>color: #facc15;</code>',
+            instruction: 'Atur elemen <code>.banner-title</code> dengan ketentuan:<br>â€¢ <code>text-align: center;</code><br>â€¢ <code>font-size: 28px;</code><br>â€¢ <code>font-weight: bold;</code><br>â€¢ <code>color: #facc15;</code>',
             htmlCode: `<div style="background:#1e1b4b; padding:24px; border-radius:12px;">\n  <div class="banner-title">SMK RPL CODING CHAMPION</div>\n</div>`,
             starterCss: `.banner-title {\n  font-family: sans-serif;\n  /* Tambahkan 4 properti yang diminta di sini */\n  \n}`,
             targetDesc: 'Teks banner rata tengah, ukuran 28px, tebal (bold), dan berwarna kuning emas (#facc15).',
@@ -1816,8 +1816,8 @@
         code: 'LEVEL 3',
         title: 'Background & Border',
         region: 'Benteng Visual & Estetika',
-        icon: '🎨',
-        badge: { icon: '💎', name: 'Surface Designer', desc: 'Mahir merancang latar belakang, bingkai border, radius sudut, dan bayangan.' },
+        icon: 'ðŸŽ¨',
+        badge: { icon: 'ðŸ’Ž', name: 'Surface Designer', desc: 'Mahir merancang latar belakang, bingkai border, radius sudut, dan bayangan.' },
         competency: 'Menerapkan background-color, background-image (gradient), border, border-radius, dan box-shadow.',
         objectives: [
           'Mengatur warna dan gradasi latar belakang menggunakan background-color dan background-image.',
@@ -1871,7 +1871,7 @@
             type: 'visual_coding',
             typeLabel: 'Visual Coding Challenge',
             title: 'Bangun Kartu Hologram Neon',
-            instruction: 'Berikan style pada <code>.holo-card</code>:<br>• <code>background-color: #0f172a;</code><br>• <code>border: 2px solid #a855f7;</code><br>• <code>border-radius: 16px;</code><br>• <code>box-shadow: 0 10px 25px rgba(168, 85, 247, 0.4);</code>',
+            instruction: 'Berikan style pada <code>.holo-card</code>:<br>â€¢ <code>background-color: #0f172a;</code><br>â€¢ <code>border: 2px solid #a855f7;</code><br>â€¢ <code>border-radius: 16px;</code><br>â€¢ <code>box-shadow: 0 10px 25px rgba(168, 85, 247, 0.4);</code>',
             htmlCode: `<div style="padding:20px; background:#060918;">\n  <div class="holo-card" style="padding:20px; color:white; font-family:sans-serif;">\n    <strong>HOLO-MODULE v3.0</strong><br/>\n    <span style="font-size:13px; color:#cbd5e1;">Sistem Pertahanan Aktif</span>\n  </div>\n</div>`,
             starterCss: `.holo-card {\n  /* Tulis 4 properti background, border, border-radius, dan box-shadow */\n  \n}`,
             targetDesc: 'Kartu gelap (#0f172a) dengan border ungu 2px, sudut 16px, dan bayangan ungu lembut.',
@@ -1893,8 +1893,8 @@
         code: 'LEVEL 4',
         title: 'CSS Box Model',
         region: 'Laboratorium Dimensi Kotak',
-        icon: '📦',
-        badge: { icon: '📐', name: 'Box Model Architect', desc: 'Menguasai perhitungan dimensi width, height, padding, border, dan margin.' },
+        icon: 'ðŸ“¦',
+        badge: { icon: 'ðŸ“', name: 'Box Model Architect', desc: 'Menguasai perhitungan dimensi width, height, padding, border, dan margin.' },
         competency: 'Menerapkan konsep CSS Box Model (Content, Padding, Border, Margin, Width, Height) secara akurat.',
         objectives: [
           'Memahami 4 lapisan utama CSS Box Model: Content, Padding, Border, dan Margin.',
@@ -1907,7 +1907,7 @@
             <div class="border border-dashed border-amber-400 p-2 rounded-lg text-amber-300">MARGIN (Jarak luar antar elemen)
               <div class="border-2 border-purple-400 p-2 mt-1 rounded-lg text-purple-300">BORDER (Garis tepi kotak)
                 <div class="border border-dashed border-cyan-400 p-2 mt-1 rounded-lg text-cyan-300">PADDING (Ruang napas di dalam border)
-                  <div class="bg-blue-600/40 p-2 mt-1 rounded text-white font-bold">CONTENT (Width × Height)</div>
+                  <div class="bg-blue-600/40 p-2 mt-1 rounded text-white font-bold">CONTENT (Width Ã— Height)</div>
                 </div>
               </div>
             </div>
@@ -1947,7 +1947,7 @@
             type: 'visual_coding',
             typeLabel: 'Visual Coding Challenge',
             title: 'Kalibrasi Dimensi & Jarak Kotak Energi',
-            instruction: 'Atur elemen <code>.energy-box</code> dengan spesifikasi Box Model berikut:<br>• <code>width: 280px;</code><br>• <code>padding: 24px;</code><br>• <code>border: 3px solid #38bdf8;</code><br>• <code>margin: 20px auto;</code>',
+            instruction: 'Atur elemen <code>.energy-box</code> dengan spesifikasi Box Model berikut:<br>â€¢ <code>width: 280px;</code><br>â€¢ <code>padding: 24px;</code><br>â€¢ <code>border: 3px solid #38bdf8;</code><br>â€¢ <code>margin: 20px auto;</code>',
             htmlCode: `<div style="background:#060918; padding:10px;">\n  <div class="energy-box" style="background:#172554; color:white; font-family:sans-serif; text-align:center;">\n    REAKTOR BOX MODEL STABIL\n  </div>\n</div>`,
             starterCss: `.energy-box {\n  /* Tulis width, padding, border, dan margin di sini */\n  \n}`,
             targetDesc: 'Kotak selebar 280px berada di tengah (margin auto), dengan padding dalam 24px dan border biru 3px.',
@@ -1971,8 +1971,8 @@
         code: 'LEVEL 5',
         title: 'CSS Layout & Flexbox',
         region: 'Inti Arsitektur Grid & Flex',
-        icon: '🧩',
-        badge: { icon: '⚡', name: 'Flexbox Master', desc: 'Menguasai penyusunan tata letak modern dengan Display, Position, dan Flexbox.' },
+        icon: 'ðŸ§©',
+        badge: { icon: 'âš¡', name: 'Flexbox Master', desc: 'Menguasai penyusunan tata letak modern dengan Display, Position, dan Flexbox.' },
         competency: 'Menggunakan CSS Flexbox (display: flex, justify-content, align-items, gap) untuk menyusun posisi elemen.',
         objectives: [
           'Memahami perilaku display: block, inline, dan flex.',
@@ -1982,10 +1982,10 @@
         theoryHtml: `
           <p><strong>CSS Flexbox</strong> adalah sistem tata letak satu dimensi yang sangat populer untuk menyusun navbar, galeri kartu, dan perataan tengah secara responsif:</p>
           <ul class="list-disc list-inside space-y-1.5 text-slate-300">
-            <li><code class="text-cyan-300">display: flex;</code> — Mengaktifkan mode Flexbox pada elemen induk (container).</li>
-            <li><code class="text-cyan-300">justify-content</code> — Mengatur posisi horizontal item: <code class="text-amber-200">flex-start</code>, <code class="text-amber-200">center</code>, <code class="text-amber-200">space-between</code>, <code class="text-amber-200">space-around</code>.</li>
-            <li><code class="text-cyan-300">align-items</code> — Mengatur posisi vertikal item: <code class="text-amber-200">stretch</code>, <code class="text-amber-200">center</code>, <code class="text-amber-200">flex-start</code>, <code class="text-amber-200">flex-end</code>.</li>
-            <li><code class="text-cyan-300">gap</code> — Memberikan jarak celah yang seragam antar item flex (misal: <code class="text-amber-200">gap: 16px;</code>).</li>
+            <li><code class="text-cyan-300">display: flex;</code> â€” Mengaktifkan mode Flexbox pada elemen induk (container).</li>
+            <li><code class="text-cyan-300">justify-content</code> â€” Mengatur posisi horizontal item: <code class="text-amber-200">flex-start</code>, <code class="text-amber-200">center</code>, <code class="text-amber-200">space-between</code>, <code class="text-amber-200">space-around</code>.</li>
+            <li><code class="text-cyan-300">align-items</code> â€” Mengatur posisi vertikal item: <code class="text-amber-200">stretch</code>, <code class="text-amber-200">center</code>, <code class="text-amber-200">flex-start</code>, <code class="text-amber-200">flex-end</code>.</li>
+            <li><code class="text-cyan-300">gap</code> â€” Memberikan jarak celah yang seragam antar item flex (misal: <code class="text-amber-200">gap: 16px;</code>).</li>
           </ul>
         `,
         demoHtml: `<div class="navbar-demo">\n  <div class="item">Home</div>\n  <div class="item">Materi</div>\n  <div class="item">Kontak</div>\n</div>`,
@@ -2025,7 +2025,7 @@
             type: 'visual_coding',
             typeLabel: 'Visual Coding Challenge',
             title: 'Susun 3 Modul Server dengan Flexbox',
-            instruction: 'Atur container <code>.server-rack</code> agar ketiga kartu server sejajar rapi di tengah:<br>• <code>display: flex;</code><br>• <code>justify-content: center;</code><br>• <code>align-items: center;</code><br>• <code>gap: 16px;</code>',
+            instruction: 'Atur container <code>.server-rack</code> agar ketiga kartu server sejajar rapi di tengah:<br>â€¢ <code>display: flex;</code><br>â€¢ <code>justify-content: center;</code><br>â€¢ <code>align-items: center;</code><br>â€¢ <code>gap: 16px;</code>',
             htmlCode: `<div class="server-rack" style="background:#090d16; height:150px; padding:12px; border-radius:12px; font-family:sans-serif;">\n  <div style="background:#0284c7; color:white; padding:14px 18px; border-radius:10px; font-weight:bold;">NODE 01</div>\n  <div style="background:#7c3aed; color:white; padding:14px 18px; border-radius:10px; font-weight:bold;">NODE 02</div>\n  <div style="background:#059669; color:white; padding:14px 18px; border-radius:10px; font-weight:bold;">NODE 03</div>\n</div>`,
             starterCss: `.server-rack {\n  /* Aktifkan Flexbox dan atur perataan tengah serta gap 16px */\n  \n}`,
             targetDesc: 'Ketiga kotak NODE 01, 02, 03 berjajar horizontal tepat di tengah container dengan jarak 16px.',
@@ -2047,8 +2047,8 @@
         code: 'LEVEL 6',
         title: 'Final Challenge & Project',
         region: 'Pusat Kendali CSS Code World',
-        icon: '🚀',
-        badge: { icon: '👑', name: 'Grand Web Architect', desc: 'Menaklukkan seluruh wilayah CSS Code World dan membangun komponen web utuh!' },
+        icon: 'ðŸš€',
+        badge: { icon: 'ðŸ‘‘', name: 'Grand Web Architect', desc: 'Menaklukkan seluruh wilayah CSS Code World dan membangun komponen web utuh!' },
         competency: 'Menggabungkan berbagai properti CSS, melakukan debugging kode kompleks, dan membangun antarmuka web sesuai desain target.',
         objectives: [
           'Mengintegrasikan selector, tipografi, background, border, box model, dan flexbox secara terpadu.',
@@ -2221,7 +2221,7 @@
       document.getElementById(id).classList.add('hidden');
     }
 
-    function showToast(msg, icon = '🔔') {
+    function showToast(msg, icon = 'ðŸ””') {
       const box = document.getElementById('toast-box');
       document.getElementById('toast-text').textContent = msg;
       document.getElementById('toast-icon').textContent = icon;
@@ -2308,12 +2308,12 @@
       const name = document.getElementById('input-player-name').value.trim();
       const className = document.getElementById('input-player-class').value.trim();
       const avatarInput = document.querySelector('input[name="avatar"]:checked');
-      const avatar = avatarInput ? avatarInput.value : '🧑‍💻';
+      const avatar = avatarInput ? avatarInput.value : 'ðŸ§‘â€ðŸ’»';
 
       if (!name) return;
       gameState.player = { name, className, avatar };
       saveState();
-      showToast(`Selamat datang, Agen ${name}!`, '🚀');
+      showToast(`Selamat datang, Agen ${name}!`, 'ðŸš€');
       startDiagnosticTest('pre');
     }
 
@@ -2353,7 +2353,7 @@
 
       const nextBtn = document.getElementById('test-next-btn');
       nextBtn.disabled = true;
-      nextBtn.textContent = testIndex === DIAGNOSTIC_QUESTIONS.length - 1 ? 'SELESAI & LIHAT HASIL ✓' : 'LANJUT →';
+      nextBtn.textContent = testIndex === DIAGNOSTIC_QUESTIONS.length - 1 ? 'SELESAI & LIHAT HASIL âœ“' : 'LANJUT â†’';
 
       const letters = ['A', 'B', 'C', 'D'];
       const container = document.getElementById('test-question-container');
@@ -2400,10 +2400,10 @@
       fb.classList.remove('hidden', 'border-emerald-500/40', 'bg-emerald-950/40', 'text-emerald-200', 'border-rose-500/40', 'bg-rose-950/40', 'text-rose-200');
       if (isCorrect) {
         fb.classList.add('border-emerald-500/40', 'bg-emerald-950/40', 'text-emerald-200');
-        fb.innerHTML = `<strong>✅ Jawaban Tepat!</strong> ${q.explanation}`;
+        fb.innerHTML = `<strong>âœ… Jawaban Tepat!</strong> ${q.explanation}`;
       } else {
         fb.classList.add('border-rose-500/40', 'bg-rose-950/40', 'text-rose-200');
-        fb.innerHTML = `<strong>❌ Kurang Tepat.</strong> ${q.explanation}`;
+        fb.innerHTML = `<strong>âŒ Kurang Tepat.</strong> ${q.explanation}`;
       }
 
       document.getElementById('test-next-btn').disabled = false;
@@ -2418,13 +2418,13 @@
         if (currentTestMode === 'pre') {
           gameState.preTestScore = finalScore;
           saveState();
-          showToast(`Pre-Test selesai! Skor awal kamu: ${finalScore}/100`, '📊');
+          showToast(`Pre-Test selesai! Skor awal kamu: ${finalScore}/100`, 'ðŸ“Š');
           navigateTo('dashboard');
         } else {
           gameState.postTestScore = finalScore;
           saveState();
           triggerConfetti();
-          showToast(`Post-Test selesai! Nilai kamu: ${finalScore}/100`, '🎓');
+          showToast(`Post-Test selesai! Nilai kamu: ${finalScore}/100`, 'ðŸŽ“');
           navigateTo('evaluation');
         }
       }
@@ -2464,18 +2464,18 @@
       if (completedLevels === LEVELS_DATA.length) {
         ctaWrap.innerHTML = `
           <button onclick="startDiagnosticTest('post')" class="btn-cyan px-5 py-2.5 rounded-xl font-orbitron font-bold text-xs text-white animate-glow">
-            📝 ${gameState.postTestScore !== null ? 'ULANGI POST-TEST' : 'KERJAKAN POST-TEST'}
+            ðŸ“ ${gameState.postTestScore !== null ? 'ULANGI POST-TEST' : 'KERJAKAN POST-TEST'}
           </button>
           ${isGraduated() ? `
             <button onclick="navigateTo('certificate')" class="btn-cyber px-5 py-2.5 rounded-xl font-orbitron font-bold text-xs text-white">
-              🎓 LIHAT SERTIFIKAT
+              ðŸŽ“ LIHAT SERTIFIKAT
             </button>
           ` : ''}
         `;
       } else {
         ctaWrap.innerHTML = `
           <span class="text-xs px-3.5 py-2 rounded-xl bg-slate-900 border border-slate-700 text-slate-400">
-            🔒 Post-Test terbuka setelah Level 1–6 selesai
+            ðŸ”’ Post-Test terbuka setelah Level 1â€“6 selesai
           </span>
         `;
       }
@@ -2486,7 +2486,7 @@
         const isUnlocked = lvl.id <= gameState.unlockedLevel;
         const res = gameState.levelResults[lvl.id];
         const isDone = res && res.completed;
-        const stars = isDone ? '⭐'.repeat(res.stars) + '☆'.repeat(3 - res.stars) : '☆☆☆';
+        const stars = isDone ? 'â­'.repeat(res.stars) + 'â˜†'.repeat(3 - res.stars) : 'â˜†â˜†â˜†';
 
         return `
           <div class="level-card rounded-3xl p-6 border ${isDone ? 'border-emerald-500/45' : isUnlocked ? 'border-cyan-500/40' : 'border-slate-800 locked'} flex flex-col justify-between relative overflow-hidden">
@@ -2500,7 +2500,7 @@
 
               <div class="flex items-start gap-3.5 mb-3">
                 <div class="w-12 h-12 rounded-2xl bg-slate-900/90 border border-slate-700 flex items-center justify-center text-2xl shrink-0">
-                  ${isUnlocked ? lvl.icon : '🔒'}
+                  ${isUnlocked ? lvl.icon : 'ðŸ”’'}
                 </div>
                 <div>
                   <div class="text-[11px] text-purple-300 font-semibold">${lvl.region}</div>
@@ -2514,16 +2514,16 @@
             <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-3">
               <div class="text-xs">
                 ${isDone
-                  ? `<span class="text-emerald-400 font-semibold">✓ Skor: ${res.score} (${res.accuracy}%)</span>`
+                  ? `<span class="text-emerald-400 font-semibold">âœ“ Skor: ${res.score} (${res.accuracy}%)</span>`
                   : isUnlocked
-                    ? `<span class="text-cyan-300 font-semibold">● Siap Dijelajahi</span>`
+                    ? `<span class="text-cyan-300 font-semibold">â— Siap Dijelajahi</span>`
                     : `<span class="text-slate-500">Selesaikan Level ${lvl.id - 1}</span>`
                 }
               </div>
 
               <button ${!isUnlocked ? 'disabled' : ''} onclick="openLevelMaterial(${lvl.id})"
                 class="${isUnlocked ? 'btn-cyber text-white' : 'bg-slate-800 text-slate-500 cursor-not-allowed'} px-4 py-2.5 rounded-xl font-orbitron font-bold text-xs">
-                ${isDone ? 'MAIN LAGI' : isUnlocked ? 'MASUK →' : 'TERKUNCI'}
+                ${isDone ? 'MAIN LAGI' : isUnlocked ? 'MASUK â†’' : 'TERKUNCI'}
               </button>
             </div>
           </div>
@@ -2541,7 +2541,7 @@
       const lvl = LEVELS_DATA.find(l => l.id === levelId);
       if (!lvl) return;
 
-      document.getElementById('mat-level-badge').textContent = `${lvl.code} • ${lvl.region}`;
+      document.getElementById('mat-level-badge').textContent = `${lvl.code} â€¢ ${lvl.region}`;
       document.getElementById('mat-title').textContent = lvl.title;
 
       document.getElementById('mat-objectives').innerHTML = lvl.objectives.map(obj => `<li>${obj}</li>`).join('');
@@ -2639,7 +2639,7 @@
       document.getElementById('chal-title').textContent = chal.title;
       document.getElementById('chal-step-num').textContent = activeChallengeIndex + 1;
       document.getElementById('chal-step-total').textContent = lvl.challenges.length;
-      document.getElementById('chal-attempts').textContent = '❤️❤️❤️';
+      document.getElementById('chal-attempts').textContent = 'â¤ï¸â¤ï¸â¤ï¸';
 
       // Progress Dots
       document.getElementById('chal-progress-dots').innerHTML = lvl.challenges.map((_, idx) => {
@@ -2685,14 +2685,14 @@
         ws.innerHTML = `
           <div class="bg-slate-900/90 border border-slate-700 rounded-2xl p-5 mb-5 text-slate-200 text-sm sm:text-base leading-relaxed">
             ${chal.instruction}
-            <div class="text-xs text-cyan-400 mt-2">💡 Tips: Seret (Drag & Drop) kartu kode untuk menukar urutannya, atau klik 2 kartu secara berurutan untuk menukar posisi.</div>
+            <div class="text-xs text-cyan-400 mt-2">ðŸ’¡ Tips: Seret (Drag & Drop) kartu kode untuk menukar urutannya, atau klik 2 kartu secara berurutan untuk menukar posisi.</div>
           </div>
           <div id="dnd-container" class="flex flex-wrap items-center gap-3 p-6 rounded-2xl bg-slate-950/90 border-2 border-dashed border-cyan-500/40 min-h-[96px]">
             ${renderDndTokensHtml()}
           </div>
           <div class="mt-5 flex justify-end">
             <button type="button" onclick="submitDragDrop()" class="btn-cyber px-7 py-3 rounded-xl font-orbitron font-bold text-xs sm:text-sm text-white">
-              PERIKSA SUSUNAN KODE ✓
+              PERIKSA SUSUNAN KODE âœ“
             </button>
           </div>
         `;
@@ -2709,7 +2709,7 @@
                 <div class="md:col-span-5 font-code text-sm text-cyan-300 bg-slate-950 px-3.5 py-2.5 rounded-xl border border-slate-800">
                   ${escapeHtml(p.prop)}
                 </div>
-                <div class="md:col-span-1 text-center text-slate-500 hidden md:block">➔</div>
+                <div class="md:col-span-1 text-center text-slate-500 hidden md:block">âž”</div>
                 <div class="md:col-span-6">
                   <select id="match-select-${idx}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-950 border border-purple-500/40 text-sm text-slate-200 focus:outline-none focus:border-cyan-400">
                     <option value="">-- Pilih Fungsi yang Sesuai --</option>
@@ -2721,7 +2721,7 @@
           </div>
           <div class="mt-5 flex justify-end">
             <button type="button" onclick="submitCssMatching()" class="btn-cyber px-7 py-3 rounded-xl font-orbitron font-bold text-xs sm:text-sm text-white">
-              VERIFIKASI PASANGAN ✓
+              VERIFIKASI PASANGAN âœ“
             </button>
           </div>
         `;
@@ -2738,7 +2738,7 @@
           </div>
           <div class="mt-5 flex justify-end">
             <button type="button" onclick="submitCodeCompletion()" class="btn-cyber px-7 py-3 rounded-xl font-orbitron font-bold text-xs sm:text-sm text-white">
-              JALANKAN & PERIKSA ✓
+              JALANKAN & PERIKSA âœ“
             </button>
           </div>
         `;
@@ -2749,14 +2749,14 @@
           </div>
           <div class="rounded-2xl bg-slate-950 border border-rose-500/40 overflow-hidden">
             <div class="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-slate-800">
-              <span class="font-code text-xs text-rose-300">buggy-style.css — Perbaiki Sintaks di Bawah Ini</span>
-              <button type="button" onclick="resetBuggyEditor()" class="text-xs text-slate-400 hover:text-white">↺ Reset Kode</button>
+              <span class="font-code text-xs text-rose-300">buggy-style.css â€” Perbaiki Sintaks di Bawah Ini</span>
+              <button type="button" onclick="resetBuggyEditor()" class="text-xs text-slate-400 hover:text-white">â†º Reset Kode</button>
             </div>
             <textarea id="find-error-textarea" rows="7" spellcheck="false" class="w-full p-4 font-code text-sm code-textarea">${chal.buggyCode}</textarea>
           </div>
           <div class="mt-5 flex justify-end">
             <button type="button" onclick="submitFindError()" class="btn-cyber px-7 py-3 rounded-xl font-orbitron font-bold text-xs sm:text-sm text-white">
-              PERIKSA PERBAIKAN KODE ✓
+              PERIKSA PERBAIKAN KODE âœ“
             </button>
           </div>
         `;
@@ -2765,11 +2765,11 @@
           <!-- Instruction & Target Box -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 mb-5">
             <div class="lg:col-span-8 bg-slate-900/90 border border-cyan-500/30 rounded-2xl p-4 sm:p-5 text-slate-200 text-xs sm:text-sm leading-relaxed">
-              <div class="font-orbitron font-bold text-cyan-300 text-xs uppercase tracking-wider mb-1.5">📋 Instruksi Misi Coding</div>
+              <div class="font-orbitron font-bold text-cyan-300 text-xs uppercase tracking-wider mb-1.5">ðŸ“‹ Instruksi Misi Coding</div>
               ${chal.instruction}
             </div>
             <div class="lg:col-span-4 bg-purple-950/35 border border-purple-500/35 rounded-2xl p-4 sm:p-5 text-xs sm:text-sm">
-              <div class="font-orbitron font-bold text-purple-300 text-xs uppercase tracking-wider mb-1.5">🎯 Target Visual</div>
+              <div class="font-orbitron font-bold text-purple-300 text-xs uppercase tracking-wider mb-1.5">ðŸŽ¯ Target Visual</div>
               <p class="text-slate-300">${chal.targetDesc}</p>
             </div>
           </div>
@@ -2791,10 +2791,10 @@
                   <span class="font-code text-xs font-bold text-cyan-300">style.css (Editor Kode CSS)</span>
                   <div class="flex items-center gap-2">
                     <button type="button" onclick="resetVisualEditor()" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-300 transition">
-                      ↺ RESET
+                      â†º RESET
                     </button>
                     <button type="button" onclick="runVisualCode(true)" class="btn-cyber px-4 py-1.5 rounded-lg font-orbitron font-bold text-xs text-white">
-                      ▶ JALANKAN KODE
+                      â–¶ JALANKAN KODE
                     </button>
                   </div>
                 </div>
@@ -2925,7 +2925,7 @@
       });
 
       if (!allSelected) {
-        showToast('Lengkapi semua pilihan pasangan terlebih dahulu!', '⚠️');
+        showToast('Lengkapi semua pilihan pasangan terlebih dahulu!', 'âš ï¸');
         return;
       }
 
@@ -3030,7 +3030,7 @@
 
       const fbBox = document.getElementById('chal-feedback-box');
       fbBox.className = 'mt-6 rounded-2xl p-5 border border-emerald-400/50 bg-emerald-950/50 text-emerald-100';
-      document.getElementById('chal-feedback-icon').textContent = '🎉';
+      document.getElementById('chal-feedback-icon').textContent = 'ðŸŽ‰';
       document.getElementById('chal-feedback-title').textContent = `Misi Berhasil! (+${earned} Poin)`;
       document.getElementById('chal-feedback-msg').innerHTML = explanation;
       document.getElementById('chal-feedback-hint').classList.add('hidden');
@@ -3039,7 +3039,7 @@
       const isLast = activeChallengeIndex === lvl.challenges.length - 1;
       document.getElementById('chal-next-action').innerHTML = `
         <button type="button" onclick="proceedNextChallenge()" class="btn-cyber px-6 py-3 rounded-xl font-orbitron font-bold text-xs text-white shrink-0">
-          ${isLast ? 'SELESAIKAN LEVEL 🏆' : 'MISI BERIKUTNYA →'}
+          ${isLast ? 'SELESAIKAN LEVEL ðŸ†' : 'MISI BERIKUTNYA â†’'}
         </button>
       `;
     }
@@ -3054,26 +3054,26 @@
         challengeAttempts = Math.max(0, challengeAttempts - 1);
       }
 
-      document.getElementById('chal-attempts').textContent = challengeAttempts > 0 ? '❤️'.repeat(challengeAttempts) : '💔';
+      document.getElementById('chal-attempts').textContent = challengeAttempts > 0 ? 'â¤ï¸'.repeat(challengeAttempts) : 'ðŸ’”';
 
       const fbBox = document.getElementById('chal-feedback-box');
       fbBox.className = 'mt-6 rounded-2xl p-5 border border-rose-400/50 bg-rose-950/50 text-rose-100';
-      document.getElementById('chal-feedback-icon').textContent = '⚠️';
+      document.getElementById('chal-feedback-icon').textContent = 'âš ï¸';
       document.getElementById('chal-feedback-title').textContent = challengeAttempts > 0
-        ? `Belum Tepat — Sisa Kesempatan: ${challengeAttempts}`
+        ? `Belum Tepat â€” Sisa Kesempatan: ${challengeAttempts}`
         : 'Kesempatan Habis';
       document.getElementById('chal-feedback-msg').innerHTML = reason;
 
       const hintEl = document.getElementById('chal-feedback-hint');
       hintEl.classList.remove('hidden');
-      hintEl.innerHTML = `<strong>💡 Petunjuk Belajar:</strong> ${chal.hint}`;
+      hintEl.innerHTML = `<strong>ðŸ’¡ Petunjuk Belajar:</strong> ${chal.hint}`;
 
       if (challengeAttempts === 0) {
         challengeSolved = true;
         const isLast = activeChallengeIndex === lvl.challenges.length - 1;
         document.getElementById('chal-next-action').innerHTML = `
           <button type="button" onclick="proceedNextChallenge()" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 font-orbitron font-bold text-xs text-white shrink-0">
-            ${isLast ? 'LIHAT HASIL LEVEL →' : 'LANJUT MISI →'}
+            ${isLast ? 'LIHAT HASIL LEVEL â†’' : 'LANJUT MISI â†’'}
           </button>
         `;
       } else {
@@ -3132,7 +3132,7 @@
       // Render Level Result Screen
       document.getElementById('res-level-title').textContent = `${lvl.code}: ${lvl.title.toUpperCase()} SELESAI!`;
       document.getElementById('res-level-subtitle').textContent = lvl.competency;
-      document.getElementById('res-stars').textContent = '⭐'.repeat(stars) + '☆'.repeat(3 - stars);
+      document.getElementById('res-stars').textContent = 'â­'.repeat(stars) + 'â˜†'.repeat(3 - stars);
       document.getElementById('res-badge-icon').textContent = lvl.badge.icon;
       document.getElementById('res-badge-name').textContent = lvl.badge.name;
       document.getElementById('res-badge-desc').textContent = lvl.badge.desc;
@@ -3147,9 +3147,9 @@
 
       const recBox = document.getElementById('res-recommendation');
       if (accuracy >= 80) {
-        recBox.innerHTML = `<strong class="text-emerald-400">✅ Evaluasi Kompetensi Sangat Baik:</strong> Kamu telah melampaui batas ketuntasan (≥ 80%). Silakan lanjutkan petualangan ke wilayah berikutnya!`;
+        recBox.innerHTML = `<strong class="text-emerald-400">âœ… Evaluasi Kompetensi Sangat Baik:</strong> Kamu telah melampaui batas ketuntasan (â‰¥ 80%). Silakan lanjutkan petualangan ke wilayah berikutnya!`;
       } else {
-        recBox.innerHTML = `<strong class="text-amber-300">📌 Rekomendasi Belajar:</strong> Akurasimu pada level ini adalah ${accuracy}%. Disarankan meninjau kembali materi <em>${lvl.title}</em> agar mencapai penguasaan ≥ 80%.`;
+        recBox.innerHTML = `<strong class="text-amber-300">ðŸ“Œ Rekomendasi Belajar:</strong> Akurasimu pada level ini adalah ${accuracy}%. Disarankan meninjau kembali materi <em>${lvl.title}</em> agar mencapai penguasaan â‰¥ 80%.`;
       }
 
       navigateTo('level-result');
@@ -3208,8 +3208,8 @@
         return `
           <div class="flex items-center justify-between p-3 rounded-xl bg-slate-950/80 border border-slate-800">
             <div>
-              <div class="text-xs font-orbitron font-bold text-cyan-300">${lvl.code} • ${lvl.title}</div>
-              <div class="text-[11px] text-slate-400">${r ? `Akurasi: ${r.accuracy}% • ${'⭐'.repeat(r.stars)}` : 'Belum diselesaikan'}</div>
+              <div class="text-xs font-orbitron font-bold text-cyan-300">${lvl.code} â€¢ ${lvl.title}</div>
+              <div class="text-[11px] text-slate-400">${r ? `Akurasi: ${r.accuracy}% â€¢ ${'â­'.repeat(r.stars)}` : 'Belum diselesaikan'}</div>
             </div>
             <div class="font-orbitron font-bold text-sm ${r ? 'text-emerald-400' : 'text-slate-600'}">
               ${r ? `${r.score} pts` : '0 pts'}
@@ -3237,7 +3237,7 @@
         const owned = gameState.badges.includes(lvl.id);
         return `
           <div class="p-3.5 rounded-2xl border text-center ${owned ? 'bg-indigo-950/60 border-purple-400/50' : 'bg-slate-950/60 border-slate-800 opacity-45'}">
-            <div class="text-3xl mb-1">${owned ? lvl.badge.icon : '🔒'}</div>
+            <div class="text-3xl mb-1">${owned ? lvl.badge.icon : 'ðŸ”’'}</div>
             <div class="font-orbitron font-bold text-xs text-white">${lvl.badge.name}</div>
             <div class="text-[10px] text-slate-400 mt-0.5">${lvl.code}</div>
           </div>
@@ -3249,18 +3249,18 @@
       if (isGraduated()) {
         gradBox.innerHTML = `
           <div>
-            <div class="font-orbitron font-bold text-lg text-emerald-300">🎓 SELAMAT! KAMU DINYATAKAN LULUS & KOMPETEN</div>
+            <div class="font-orbitron font-bold text-lg text-emerald-300">ðŸŽ“ SELAMAT! KAMU DINYATAKAN LULUS & KOMPETEN</div>
             <p class="text-xs sm:text-sm text-slate-300 mt-1">Seluruh level selesai dengan nilai Post-Test (${post}) dan Proyek Akhir (${lv6.accuracy}) memenuhi standar minimal 80.</p>
           </div>
           <button onclick="navigateTo('certificate')" class="btn-cyber px-6 py-3 rounded-xl font-orbitron font-bold text-xs text-white">
-            BUKA SERTIFIKAT DIGITAL →
+            BUKA SERTIFIKAT DIGITAL â†’
           </button>
         `;
       } else {
         gradBox.innerHTML = `
           <div>
-            <div class="font-orbitron font-bold text-base text-amber-300">⏳ Status Kelulusan: Dalam Proses</div>
-            <p class="text-xs text-slate-300 mt-1">Syarat Sertifikat: Selesaikan Level 1–6, raih nilai ≥ 80 pada Proyek Akhir (Level 6) dan Post-Test.</p>
+            <div class="font-orbitron font-bold text-base text-amber-300">â³ Status Kelulusan: Dalam Proses</div>
+            <p class="text-xs text-slate-300 mt-1">Syarat Sertifikat: Selesaikan Level 1â€“6, raih nilai â‰¥ 80 pada Proyek Akhir (Level 6) dan Post-Test.</p>
           </div>
           ${countDone === 6 ? `
             <button onclick="startDiagnosticTest('post')" class="btn-cyan px-5 py-2.5 rounded-xl font-orbitron font-bold text-xs text-white">
@@ -3274,7 +3274,7 @@
     function renderCertificate() {
       if (!gameState.player) return;
       document.getElementById('cert-student-name').textContent = gameState.player.name.toUpperCase();
-      document.getElementById('cert-student-class').textContent = `Kelas ${gameState.player.className} • Rekayasa Perangkat Lunak`;
+      document.getElementById('cert-student-class').textContent = `Kelas ${gameState.player.className} â€¢ Rekayasa Perangkat Lunak`;
       document.getElementById('cert-total-score').textContent = gameState.totalScore;
       document.getElementById('cert-posttest-score').textContent = `${gameState.postTestScore || 0} / 100`;
 
@@ -3294,7 +3294,7 @@
         gameState = JSON.parse(JSON.stringify(defaultState));
         closeModal('confirm-modal');
         document.getElementById('landing-start-label').textContent = 'MULAI GAME';
-        showToast('Seluruh progres berhasil direset.', '🗑️');
+        showToast('Seluruh progres berhasil direset.', 'ðŸ—‘ï¸');
         navigateTo('landing');
       };
       openModal('confirm-modal');
@@ -3316,10 +3316,10 @@
 
   <!-- =====================================================================
        BACKGROUND MUSIC PLAYER (BGM)
-       Lagu: "Sport Trap (Short Version)" — Alexzavesa
+       Lagu: "Sport Trap (Short Version)" â€” Alexzavesa
        ===================================================================== -->
   <div id="bgm-widget" data-collapsed="false" role="region" aria-label="Pemutar musik latar">
-    <div id="bgm-hint" hidden>🔊 Klik atau ketuk di mana saja untuk memulai musik</div>
+    <div id="bgm-hint" hidden>ðŸ”Š Klik atau ketuk di mana saja untuk memulai musik</div>
 
     <!-- Mode ringkas -->
     <button id="bgm-fab" type="button" aria-label="Buka kontrol musik" title="Buka kontrol musik">
@@ -3332,7 +3332,7 @@
         <div id="bgm-eq" class="bgm-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
         <div class="bgm-meta">
           <div class="bgm-label">MUSIK LATAR</div>
-          <div class="bgm-title" title="Sport Trap (Short Version) — Alexzavesa">Sport Trap — Alexzavesa</div>
+          <div class="bgm-title" title="Sport Trap (Short Version) â€” Alexzavesa">Sport Trap â€” Alexzavesa</div>
         </div>
         <button id="bgm-collapse" type="button" class="bgm-icon-btn is-small" aria-label="Ringkas kontrol musik" title="Ringkas">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -3354,7 +3354,7 @@
     </div>
   </div>
 
-  <!-- Data audio (base64) — dibaca oleh skrip BGM lalu dihapus dari DOM -->
+  <!-- Data audio (base64) â€” dibaca oleh skrip BGM lalu dihapus dari DOM -->
   <audio id="bgm-audio" loop preload="auto"></audio>
   <script type="text/plain" id="bgm-b64">
 //vQRAAH8AAAaQAAAAgAAA0gAAABE/Hk4KMkdcqMv1vAJJpwgdIENC6ABo9MEEhYIhotYWzsQLCxCBikwQ6PhRlusnPSByNtG3TH
@@ -20215,7 +20215,7 @@ VVVVVVVVVVU=
   <script>
     /**
      * =========================================================================
-     * BGM ENGINE — musik latar otomatis + kontrol volume
+     * BGM ENGINE â€” musik latar otomatis + kontrol volume
      * - Mencoba langsung memutar saat game dibuka.
      * - Jika browser memblokir autoplay (kebijakan semua browser modern),
      *   musik otomatis mulai pada interaksi pertama pemain (klik/ketuk/tombol).
@@ -20445,7 +20445,7 @@ VVVVVVVVVVU=
 
   <script>
     /**
-     * COVER SCREEN — halaman depan sebelum menu utama.
+     * COVER SCREEN â€” halaman depan sebelum menu utama.
      * Tombol MULAI sekaligus menjadi interaksi pertama pemain, sehingga
      * musik latar dijamin bisa langsung berputar.
      */
